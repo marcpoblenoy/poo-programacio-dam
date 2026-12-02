@@ -12,10 +12,12 @@ package P1PT8.EX2;
 
 public class PermisConduir{
 
+    private String nom;
     private String tipusPermis;
     private int punts;
 
-    public PermisConduir(String tipusPermis, int punts) {
+    public PermisConduir(String nom, String tipusPermis, int punts) {
+        this.nom = nom;
         this.tipusPermis = tipusPermis;
         this.punts = punts;
     }
@@ -28,6 +30,14 @@ public class PermisConduir{
         return punts;
     }
 
+    public String getNom(){
+        return nom;
+    }
+
+    public void setNom(String nom) {
+        this.nom = nom;
+    }
+
     public void setPunts(int punts) {
         this.punts = punts;
     }
@@ -38,5 +48,14 @@ public class PermisConduir{
 
     public void restarPunts(int menysPunts) {
         setPunts(getPunts() - menysPunts);
+    }
+
+    @Override
+    public String toString() {
+        return "PermisConduir{" +
+                "nom='" + nom + '\'' +
+                ", tipusPermis='" + tipusPermis + '\'' +
+                ", punts=" + punts +
+                '}';
     }
 }

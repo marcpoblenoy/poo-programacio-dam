@@ -31,9 +31,11 @@ public class Cotxe {
         this.matricula = matricula;
     }
 
-    public void informacio() {
-        System.out.println("el coche es un " + getModel() + " y te la matricula " + getMatricula());
+    @Override
+    public String toString() {
+        return "Cotxe{" +
+                "model='" + model + '\'' +
+                ", matricula='" + matricula + '\'' +
+                '}';
     }
-
-
 }
